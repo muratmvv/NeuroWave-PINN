@@ -1,4 +1,4 @@
-"""# NeuroWave-PINN: Physics-Informed Neural Network for Continuous PDE Simulation
+# NeuroWave-PINN: Physics-Informed Neural Network for Continuous PDE Simulation
 
 A Physics-Informed Neural Network (PINN) implemented in PyTorch that solves 1D spatio-temporal dissipation and wave propagation partial differential equations (PDEs) by embedding mathematical conservation laws directly into the backpropagation objective.
 
